@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marvel Construction</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <h1>Marvel Construction</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+    <section>
+        <h2>Your Trusted Building Partner</h2>
+        <p>At Marvel Construction, we deliver quality construction solutions for residential and commercial projects. From concept to completion, our team ensures your vision becomes reality.</p>
+        <img src="images/placeholder.png" alt="Marvel Construction Project">
+    </section>
+    <section>
+        <h3>Why Choose Us?</h3>
+        <ul>
+            <li>Experienced and skilled professionals</li>
+            <li>Timely project delivery</li>
+            <li>Client-focused approach</li>
+            <li>Comprehensive project management</li>
+        </ul>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2025 Marvel Construction. All rights reserved.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Marvel Construction</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>About Marvel Construction</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<p>Marvel Construction is your trusted partner in building and construction projects. Our mission is to deliver quality and timely solutions.</p>
+</main>
+<footer>
+<p>&copy; 2025 Marvel Construction. All rights reserved.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Our Services</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<ul>
+<li>Residential Construction</li>
+<li>Commercial Projects</li>
+<li>Renovation & Remodeling</li>
+<li>Project Management</li>
+</ul>
+</main>
+<footer>
+<p>&copy; 2025 Marvel Construction. All rights reserved.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>Contact Marvel Construction</h1>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+<main>
+<form>
+<label for="name">Name:</label><br>
+<input type="text" id="name" name="name"><br>
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email"><br>
+<label for="message">Message:</label><br>
+<textarea id="message" name="message"></textarea><br>
+<input type="submit" value="Send">
+</form>
+</main>
+<footer>
+<p>&copy; 2025 Marvel Construction. All rights reserved.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #004080;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 0 1em;
+    text-decoration: none;
+}
+main {
+    padding: 2em;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
+form input, form textarea {
+    width: 100%;
+    padding: 0.5em;
+    margin-bottom: 1em;
+}
+console.log('Marvel Construction website loaded.');
